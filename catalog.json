@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29",
+  "maps": [
+    {
+      "id": "Mapa Projeto Grau 2",
+      "name": "Mapa Projeto Grau 2",
+      "author": "SKATERmaker",
+      "description": "Mapa Projeto Grau 2 convertido para .rrbmaps.",
+      "category": "Mapa",
+      "sizeMB": 86.24,
+      "version": "1.0",
+      "previewUrl": "",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-maps/main/maps/Mapa%20Projeto%20Grau%202.rrbmaps",
+      "mobileWeight": "muito pesado",
+      "meshes": 1490,
+      "textures": 339
+    },
+    {
+      "id": "Sunshine Dream",
+      "name": "Sunshine Dream",
+      "author": "SKATERmaker",
+      "description": "Sunshine Dream convertido para .rrbmaps.",
+      "category": "Mapa",
+      "sizeMB": 72.56,
+      "version": "1.0",
+      "previewUrl": "",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-maps/main/maps/Sunshine%20Dream.rrbmaps",
+      "mobileWeight": "muito pesado",
+      "meshes": 4134,
+      "textures": 3462
+    },
+    {
+      "id": "ViceCityStories",
+      "name": "Vice City Stories",
+      "author": "SKATERmaker",
+      "description": "Vice City Stories convertido para .rrbmaps.",
+      "category": "Mapa",
+      "sizeMB": 22.38,
+      "version": "1.0",
+      "previewUrl": "",
+      "downloadUrl": "https://raw.githubusercontent.com/SKATERmaker/RRB-community-maps/main/maps/ViceCityStories.rrbmaps",
+      "mobileWeight": "pesado",
+      "meshes": 10069,
+      "textures": 3911
+    }
+  ]
+}
